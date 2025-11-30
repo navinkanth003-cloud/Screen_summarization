@@ -1,0 +1,51 @@
+# Add .gitignore
+*.pyc
+__pycache__/
+*.py[cod]
+*$py.class
+
+# Virtual environment
+venv/
+env/
+ENV/
+
+# Datasets (too large for git)
+datasets/
+*.pkl
+*.csv
+*.jpg
+*.png
+
+# Model checkpoints
+checkpoints/
+*.pt
+*.pth
+*.h5
+*.tflite
+
+# Logs
+*.log
+logs/
+
+# IDE
+.vscode/
+.idea/
+*.swp
+*.swo
+
+# OS
+.DS_Store
+Thumbs.db
+
+# Jupyter
+.ipynb_checkpoints/
+*.ipynb
+
+# Results
+results/
+*.json
+docs/evaluation_report.md
+
+# Temporary files
+tmp/
+temp/
